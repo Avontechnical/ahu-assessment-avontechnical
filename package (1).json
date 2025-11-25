@@ -1,0 +1,29 @@
+{
+  "name": "ahu-condition-assessment",
+  "version": "1.0.0",
+  "description": "Air Handling Unit Condition Assessment Tool - A comprehensive inspection app for AHU systems",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "ahu",
+    "hvac",
+    "inspection",
+    "assessment",
+    "facilities-management"
+  ],
+  "author": "Avon Technical Ltd",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.3.9"
+  }
+}
